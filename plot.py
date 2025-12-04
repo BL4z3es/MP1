@@ -7,7 +7,7 @@ def plot_months(data):
     plt.plot(months, data, marker='o')
     plt.title('Monthly Data')
     plt.xlabel('Months')
-    plt.ylabel('Temperature')
+    plt.ylabel('Temperature (°C)')
     plt.show()
 
 
@@ -18,7 +18,7 @@ def plot_1month(data, month):
     plt.plot(days, data, marker='o')
     plt.title(f'Daily Data for {month}')
     plt.xlabel('Days')
-    plt.ylabel('Temperature')
+    plt.ylabel('Temperature (°C)')
     plt.show()
 
 
@@ -26,7 +26,7 @@ def plotyears(data, years):
     plt.plot(years, data, marker='o')
     plt.title('Yearly Data')
     plt.xlabel('Years')
-    plt.ylabel('Temperature')
+    plt.ylabel('Temperature (°C)')
     plt.show()
 
 
@@ -36,7 +36,7 @@ def plotallmothavg(data, months = ['January', 'February', 'March', 'April', 'May
     plt.plot(months, data, marker='o')
     plt.title('Average Monthly Data Over Years')
     plt.xlabel('Months')
-    plt.ylabel('Average Temperature')
+    plt.ylabel('Average Temperature (°C)')
     plt.show()
 
 
@@ -47,7 +47,7 @@ def plotallyears(data):
         plt.plot(months, data[i*12:(i+1)*12], marker='o', label=f'Year {i+1}')
     plt.title('Average Yearly Data Over Months')
     plt.xlabel('Months')
-    plt.ylabel('Average Temperature')
+    plt.ylabel('Average Temperature (°C)')
 
     plt.show()
 
@@ -60,7 +60,7 @@ def plotallyearscontinous(data):
     plt.plot(m12months, data, marker='o')
     plt.title('Average Yearly Data Over Months')
     plt.xlabel('Months')
-    plt.ylabel('Average Temperature')
+    plt.ylabel('Average Temperature (°C)')
     plt.show()
 
 
@@ -74,6 +74,7 @@ if __name__ == "__main__":
                     29, 28, 30, 31, 32, 33, 30, 29, 28, 30, 31, 32, 33, 30,
                     29, 28, 30]
     plot_1month(january_data, 'January')
+
 
 
 
